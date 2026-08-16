@@ -86,6 +86,46 @@ const toolsData = [
     description: "Microsoft's unified successor to AutoGen 0.4 and Semantic Kernel. Graph-based multi-agent workflows, MCP integration, and OpenTelemetry observability across .NET and Python.",
     link: "tools/microsoft_agent_framework.md",
     badgeColor: "#0078d4"
+  },
+  {
+    id: "mcp",
+    name: "MCP",
+    category: "Agentic Protocol",
+    description: "Model Context Protocol — the open standard for connecting AI agents to external tools and data sources. Stateless JSON-RPC 2.0 over HTTP. 100M+ SDK downloads/month.",
+    link: "tools/mcp.md",
+    badgeColor: "#d97706"
+  },
+  {
+    id: "a2a",
+    name: "A2A",
+    category: "Agentic Protocol",
+    description: "Agent2Agent Protocol — the open standard for inter-agent communication, discovery via Agent Cards, and task delegation. JSON-RPC 2.0 over HTTP with SSE streaming.",
+    link: "tools/a2a.md",
+    badgeColor: "#ea4335"
+  },
+  {
+    id: "anp",
+    name: "ANP",
+    category: "Agentic Protocol",
+    description: "Agent Network Protocol — decentralized P2P agent communication using W3C DIDs for trustless identity and JSON-LD for semantic data exchange.",
+    link: "tools/anp.md",
+    badgeColor: "#7c3aed"
+  },
+  {
+    id: "oasf",
+    name: "OASF",
+    category: "Agentic Protocol",
+    description: "Open Agentic Schema Framework — standardized schemas for defining agent capabilities, attributes, and relationships across any runtime.",
+    link: "tools/oasf.md",
+    badgeColor: "#059669"
+  },
+  {
+    id: "agents-md",
+    name: "AGENTS.md",
+    category: "Agentic Protocol",
+    description: "Open standard for repository-level context files that guide AI coding agents. The README for AI — build commands, conventions, and architecture decisions.",
+    link: "tools/agents_md.md",
+    badgeColor: "#6366f1"
   }
 ];
 
@@ -297,3 +337,63 @@ const resourcesData = [
 window.toolsData = toolsData;
 window.workflowsData = workflowsData;
 window.resourcesData = resourcesData;
+
+// Protocol-specific resources appended
+resourcesData.push(
+  {
+    title: "Model Context Protocol (MCP) Specification",
+    type: "Article",
+    tool: "MCP",
+    url: "https://modelcontextprotocol.io/",
+    description: "The official MCP specification — standardized JSON-RPC 2.0 protocol for connecting AI agents to tools, data sources, and prompts.",
+    tags: ["Protocol", "Specification", "JSON-RPC", "Open Standard"]
+  },
+  {
+    title: "MCP Python SDK",
+    type: "GitHub",
+    tool: "MCP",
+    url: "https://github.com/modelcontextprotocol/python-sdk",
+    description: "Official Python SDK for building MCP servers and clients. Create tools, resources, and prompts for AI agents.",
+    tags: ["SDK", "Python", "MCP", "Open-Source"]
+  },
+  {
+    title: "Agent2Agent (A2A) Protocol Specification",
+    type: "GitHub",
+    tool: "A2A",
+    url: "https://github.com/google/A2A",
+    description: "Official A2A protocol repo — Agent Cards, task lifecycle, JSON-RPC messaging for inter-agent communication and discovery.",
+    tags: ["Protocol", "Agent Discovery", "Task Delegation", "Open Standard"]
+  },
+  {
+    title: "A2A Protocol Official Docs",
+    type: "Article",
+    tool: "A2A",
+    url: "https://a2a-protocol.org/",
+    description: "Official documentation for the Agent2Agent protocol — discovery via Agent Cards, task management, and streaming updates.",
+    tags: ["Documentation", "Protocol", "Specification", "Google"]
+  },
+  {
+    title: "Agent Network Protocol (ANP)",
+    type: "GitHub",
+    tool: "ANP",
+    url: "https://github.com/agent-network-protocol",
+    description: "Decentralized P2P protocol for agent communication using W3C DIDs and JSON-LD. The 'HTTP of the agentic web.'",
+    tags: ["Protocol", "Decentralized", "P2P", "DID"]
+  },
+  {
+    title: "OASF — Open Agentic Schema Framework",
+    type: "GitHub",
+    tool: "OASF",
+    url: "https://github.com/agntcy/oasf",
+    description: "Standardized schema framework for defining AI agent capabilities, attributes, and relationships across any runtime.",
+    tags: ["Schema", "Framework-Agnostic", "Linux Foundation", "Metadata"]
+  },
+  {
+    title: "AGENTS.md Standard",
+    type: "Article",
+    tool: "AGENTS.md",
+    url: "https://agents.md/",
+    description: "Official standard for repository-level context files guiding AI coding agents. Build commands, conventions, and architecture.",
+    tags: ["Standard", "Context Files", "Developer Experience", "Open Standard"]
+  }
+);

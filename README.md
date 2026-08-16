@@ -2,7 +2,7 @@
 
 Welcome to the **Agentic AI & Workflow Automation Resources Hub**! This repository is a curated, comprehensive collection of resources, guides, and interactive tools designed to help developers, AI engineers, and automation specialists build, orchestrate, and deploy agentic workflows.
 
-It covers integration-first platforms like **Zapier**, **Make.com**, and **n8n**, as well as developer-first multi-agent frameworks like **CrewAI**, **AutoGen/AG2**, **LangGraph**, **Google ADK**, **OpenAI Agents SDK**, **Microsoft Agent Framework**, and **Langflow**.
+It covers integration-first platforms like **Zapier**, **Make.com**, and **n8n**, developer-first multi-agent frameworks like **CrewAI**, **AutoGen/AG2**, **LangGraph**, **Google ADK**, **OpenAI Agents SDK**, **Microsoft Agent Framework**, and **Langflow**, plus the emerging **agentic protocol stack** — **MCP**, **A2A**, **ANP**, **OASF**, and **AGENTS.md**.
 
 ---
 
@@ -43,6 +43,20 @@ We divide workflow tools into three primary paradigms. Click on the tool names t
 | | [LangGraph](tools/langgraph.md) | Stateful graph-based agent orchestration from LangChain. | Cyclic graphs, persistent state, human-in-the-loop, LangSmith observability. |
 | | [OpenAI Agents SDK](tools/openai_agents_sdk.md) | Production successor to OpenAI Swarm for multi-agent apps. | Agents + Handoffs + Guardrails, tracing, sandboxed execution, voice support. |
 | | [Microsoft Agent Framework](tools/microsoft_agent_framework.md) | Unified successor to AutoGen 0.4 and Semantic Kernel. | Graph-based workflows, MCP integration, .NET + Python, OpenTelemetry. |
+
+---
+
+## 🔌 Agentic Protocols & Standards
+
+The emerging protocol stack that enables agent interoperability, discovery, and communication:
+
+| Layer | Protocol | Description | Core Strengths |
+| :--- | :--- | :--- | :--- |
+| **Agent ↔ Tools** | [MCP](tools/mcp.md) | Model Context Protocol — universal standard for connecting agents to tools, data, and prompts. | Stateless JSON-RPC 2.0, 100M+ SDK downloads/month, Linux Foundation. |
+| **Agent ↔ Agent** | [A2A](tools/a2a.md) | Agent2Agent Protocol — inter-agent communication, discovery via Agent Cards, and task delegation. | Agent Cards, SSE streaming, 150+ organizations, v1.0 stable. |
+| **Decentralized P2P** | [ANP](tools/anp.md) | Agent Network Protocol — trustless P2P agent communication using W3C DIDs and JSON-LD. | Decentralized identity, no central authority, internet-scale. |
+| **Agent Schemas** | [OASF](tools/oasf.md) | Open Agentic Schema Framework — standardized metadata for agent capabilities and relationships. | Framework-agnostic, schema validation, Linux Foundation AGNTCY. |
+| **Context Files** | [AGENTS.md](tools/agents_md.md) | Repository-level context files guiding AI coding agents — the "README for AI." | Vendor-neutral, minimal by design, wide tool compatibility. |
 
 ---
 
