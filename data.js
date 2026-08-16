@@ -46,6 +46,46 @@ const toolsData = [
     description: "Microsoft's framework for multi-agent conversational applications with local code execution loops and human-in-the-loop options.",
     link: "workflows/code_generator_agent.md",
     badgeColor: "#9c27b0"
+  },
+  {
+    id: "ag2",
+    name: "AG2",
+    category: "Code-First Framework",
+    description: "Community-driven Agent Operating System evolved from AutoGen 0.2.x. Features StateFlow orchestration, OpenTelemetry observability, and A2A protocol for distributed agents.",
+    link: "tools/ag2.md",
+    badgeColor: "#00bcd4"
+  },
+  {
+    id: "google-adk",
+    name: "Google ADK",
+    category: "Code-First Framework",
+    description: "Google's open-source Agent Development Kit for building, evaluating, and deploying multi-agent systems. Model-agnostic with Gemini optimization and Vertex AI deployment.",
+    link: "tools/google_adk.md",
+    badgeColor: "#4285f4"
+  },
+  {
+    id: "langgraph",
+    name: "LangGraph",
+    category: "Code-First Framework",
+    description: "Stateful graph-based agent orchestration from LangChain. Cyclic graphs, persistent state, human-in-the-loop interrupts, and LangSmith observability.",
+    link: "tools/langgraph.md",
+    badgeColor: "#1a8c5e"
+  },
+  {
+    id: "openai-agents-sdk",
+    name: "OpenAI Agents SDK",
+    category: "Code-First Framework",
+    description: "OpenAI's production-ready successor to Swarm. Simple Agents + Handoffs + Guardrails primitives with built-in tracing, sandboxed execution, and voice support.",
+    link: "tools/openai_agents_sdk.md",
+    badgeColor: "#10a37f"
+  },
+  {
+    id: "microsoft-agent-framework",
+    name: "Microsoft Agent Framework",
+    category: "Code-First Framework",
+    description: "Microsoft's unified successor to AutoGen 0.4 and Semantic Kernel. Graph-based multi-agent workflows, MCP integration, and OpenTelemetry observability across .NET and Python.",
+    link: "tools/microsoft_agent_framework.md",
+    badgeColor: "#0078d4"
   }
 ];
 
@@ -73,6 +113,12 @@ const workflowsData = [
     tools: ["AutoGen", "Python Executor"],
     description: "An interactive coder agent and a code tester agent running in a loop to write python code and debug unit tests locally.",
     link: "workflows/code_generator_agent.md"
+  },
+  {
+    title: "Stateful Research Pipeline with Human Review",
+    tools: ["LangGraph", "Google ADK", "Gemini"],
+    description: "A graph-based research pipeline: LangGraph manages state and cycles while Google ADK agents search, analyze, and summarize — with human-in-the-loop approval gates.",
+    link: "tools/langgraph.md"
   }
 ];
 
@@ -176,10 +222,74 @@ const resourcesData = [
   {
     title: "LangChain Blog: Stateful Multi-Agent Orchestration Patterns",
     type: "Blog",
-    tool: "CrewAI",
+    tool: "LangGraph",
     url: "https://blog.langchain.dev/",
     description: "Technical write-up analyzing state tracking, agent routing, decision loops, and collaborative delegation.",
     tags: ["Design Patterns", "State Management", "Routing", "Advanced"]
+  },
+  {
+    title: "AG2 — Community-Driven Agent Operating System",
+    type: "GitHub",
+    tool: "AG2",
+    url: "https://github.com/ag2ai/ag2",
+    description: "Community continuation of AutoGen 0.2.x. Full Agent OS with StateFlow orchestration, OpenTelemetry, and A2A protocol.",
+    tags: ["Framework", "Multi-Agent", "Python", "Open-Source"]
+  },
+  {
+    title: "Google ADK — Agent Development Kit",
+    type: "GitHub",
+    tool: "Google ADK",
+    url: "https://github.com/google/adk-python",
+    description: "Google's open-source framework for building, evaluating, and deploying multi-agent systems with Gemini and Vertex AI.",
+    tags: ["Framework", "Multi-Agent", "Python", "Google Cloud"]
+  },
+  {
+    title: "LangGraph — Stateful Agent Orchestration",
+    type: "GitHub",
+    tool: "LangGraph",
+    url: "https://github.com/langchain-ai/langgraph",
+    description: "Graph-based framework for building stateful, production-grade AI agents with cyclic workflows, persistence, and human-in-the-loop.",
+    tags: ["Framework", "State Management", "Graph", "Python"]
+  },
+  {
+    title: "OpenAI Agents SDK",
+    type: "GitHub",
+    tool: "OpenAI Agents SDK",
+    url: "https://github.com/openai/openai-agents-python",
+    description: "Production successor to Swarm. Multi-agent handoffs, guardrails, tracing, sandboxed execution, and voice support.",
+    tags: ["Framework", "Multi-Agent", "Python", "TypeScript"]
+  },
+  {
+    title: "Microsoft Agent Framework (Semantic Kernel + AutoGen)",
+    type: "GitHub",
+    tool: "Microsoft Agent Framework",
+    url: "https://github.com/microsoft/semantic-kernel",
+    description: "Microsoft's unified agent framework combining Semantic Kernel and AutoGen. Graph-based workflows, MCP integration, and .NET + Python support.",
+    tags: ["Framework", "Enterprise", ".NET", "Python"]
+  },
+  {
+    title: "Google ADK Quickstart Guide",
+    type: "Article",
+    tool: "Google ADK",
+    url: "https://google.github.io/adk-docs/",
+    description: "Official documentation for building, testing, and deploying agents with Google's Agent Development Kit.",
+    tags: ["Documentation", "Quickstart", "Vertex AI", "Gemini"]
+  },
+  {
+    title: "LangGraph Tutorials: Multi-Agent Patterns",
+    type: "Article",
+    tool: "LangGraph",
+    url: "https://langchain-ai.github.io/langgraph/tutorials/",
+    description: "Step-by-step tutorials covering ReAct agents, supervisor patterns, human-in-the-loop, and stateful workflows.",
+    tags: ["Documentation", "Tutorials", "Multi-Agent", "State Management"]
+  },
+  {
+    title: "OpenAI Agents SDK Documentation",
+    type: "Article",
+    tool: "OpenAI Agents SDK",
+    url: "https://openai.github.io/openai-agents-python/",
+    description: "Official guide for building multi-agent apps with handoffs, guardrails, tracing, and sandboxed execution.",
+    tags: ["Documentation", "Guardrails", "Tracing", "Handoffs"]
   }
 ];
 

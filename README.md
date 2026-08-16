@@ -2,7 +2,7 @@
 
 Welcome to the **Agentic AI & Workflow Automation Resources Hub**! This repository is a curated, comprehensive collection of resources, guides, and interactive tools designed to help developers, AI engineers, and automation specialists build, orchestrate, and deploy agentic workflows.
 
-It covers integration-first platforms like **Zapier**, **Make.com**, and **n8n**, as well as developer-first multi-agent frameworks like **CrewAI**, **AutoGen**, and **Langflow**.
+It covers integration-first platforms like **Zapier**, **Make.com**, and **n8n**, as well as developer-first multi-agent frameworks like **CrewAI**, **AutoGen/AG2**, **LangGraph**, **Google ADK**, **OpenAI Agents SDK**, **Microsoft Agent Framework**, and **Langflow**.
 
 ---
 
@@ -38,6 +38,11 @@ We divide workflow tools into three primary paradigms. Click on the tool names t
 | | [Langflow](tools/langflow.md) | Visual IDE for building multi-agent AI systems, LLM chains, and RAG pipelines. | Drag-and-drop LLM components, LangChain-compatible, python backend. |
 | **Code-First Multi-Agent** | [CrewAI](tools/crewai.md) | Orchestration framework for role-playing, collaborative autonomous agents. | Structured role definition, tool delegation, task sequence. |
 | | [AutoGen](https://github.com/microsoft/autogen) | Framework for multi-agent conversation with customizable agents and human input. | Event-driven agents, code execution loop, conversation patterns. |
+| | [AG2](tools/ag2.md) | Community-driven Agent OS evolved from AutoGen 0.2.x. | StateFlow orchestration, OpenTelemetry, A2A protocol, multi-provider LLM. |
+| | [Google ADK](tools/google_adk.md) | Google's open-source Agent Development Kit for multi-agent systems. | Model-agnostic, MCP support, Vertex AI deploy, built-in eval tooling. |
+| | [LangGraph](tools/langgraph.md) | Stateful graph-based agent orchestration from LangChain. | Cyclic graphs, persistent state, human-in-the-loop, LangSmith observability. |
+| | [OpenAI Agents SDK](tools/openai_agents_sdk.md) | Production successor to OpenAI Swarm for multi-agent apps. | Agents + Handoffs + Guardrails, tracing, sandboxed execution, voice support. |
+| | [Microsoft Agent Framework](tools/microsoft_agent_framework.md) | Unified successor to AutoGen 0.4 and Semantic Kernel. | Graph-based workflows, MCP integration, .NET + Python, OpenTelemetry. |
 
 ---
 
@@ -82,6 +87,11 @@ Each workflow above is backed by an extensive **Design Thinking deep-dive** — 
 - [n8n](https://github.com/n8n-io/n8n) - Node-based workflow automation with advanced AI node integration.
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual interface for LangChain. Build agents, chains, and RAG in minutes.
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft's agentic framework supporting multi-agent conversation and LLMs.
+- [AG2](https://github.com/ag2ai/ag2) - Community-driven Agent OS evolved from AutoGen 0.2.x with StateFlow and A2A protocol.
+- [Google ADK](https://github.com/google/adk-python) - Google's open-source Agent Development Kit for multi-agent systems with Vertex AI deployment.
+- [LangGraph](https://github.com/langchain-ai/langgraph) - Stateful graph-based agent orchestration with persistent state and human-in-the-loop.
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - Production successor to Swarm with guardrails, tracing, and sandboxed execution.
+- [Microsoft Agent Framework](https://github.com/microsoft/semantic-kernel) - Unified successor to AutoGen 0.4 + Semantic Kernel for enterprise agents.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Drag & drop UI to build customized LLM flows.
 
 ### YouTube Channels & Tutorials
@@ -95,6 +105,11 @@ Each workflow above is backed by an extensive **Design Thinking deep-dive** — 
 - [n8n Advanced AI Nodes Docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.advanced-ai/) - Detailed instructions on using LLMs, memory, embeddings, and agents in n8n.
 - [Langflow Quickstart](https://docs.langflow.org/) - Guide on installing Langflow locally and building your first conversational agent.
 - [CrewAI Documentation](https://docs.crewai.com/) - Explains agents, tasks, tools, processes, and memory management.
+- [AG2 Documentation](https://docs.ag2.ai/) - Agent Operating System docs covering StateFlow, A2A protocol, and migration from AutoGen.
+- [Google ADK Documentation](https://google.github.io/adk-docs/) - Build, evaluate, and deploy multi-agent systems with Gemini and Vertex AI.
+- [LangGraph Documentation](https://langchain-ai.github.io/langgraph/) - Stateful graph orchestration tutorials, ReAct agents, and supervisor patterns.
+- [OpenAI Agents SDK Docs](https://openai.github.io/openai-agents-python/) - Agents, handoffs, guardrails, tracing, and sandboxed code execution.
+- [Microsoft Agent Framework Docs](https://learn.microsoft.com/en-us/semantic-kernel/agents/) - Enterprise agent framework with MCP integration and .NET + Python support.
 
 ---
 
