@@ -395,5 +395,125 @@ resourcesData.push(
     url: "https://agents.md/",
     description: "Official standard for repository-level context files guiding AI coding agents. Build commands, conventions, and architecture.",
     tags: ["Standard", "Context Files", "Developer Experience", "Open Standard"]
+  },
+  {
+    title: "MCP: The Complete Engineering Guide",
+    type: "Blog",
+    tool: "MCP",
+    url: "https://medium.com/@rishabkumar/model-context-protocol-mcp-the-complete-engineering-guide",
+    description: "Deep dive into MCP architecture, internals, and production-grade use cases. Covers the three primitives (Tools, Resources, Prompts) and advanced patterns.",
+    tags: ["Medium", "Deep Dive", "Architecture", "Production"]
+  },
+  {
+    title: "MCP Foundations: A Practical Guide for Software Engineers",
+    type: "Blog",
+    tool: "MCP",
+    url: "https://medium.com/@netraprasadneupane/mcp-foundations-a-practical-guide-for-software-engineers",
+    description: "Clears up common MCP misconceptions and provides practical implementation tips. Covers foundational concepts for building MCP integrations.",
+    tags: ["Medium", "Beginner Friendly", "Foundations", "Best Practices"]
+  },
+  {
+    title: "Building Your First MCP Server: A Beginner's Guide",
+    type: "Blog",
+    tool: "MCP",
+    url: "https://dev.to/debs_obrien/building-your-first-mcp-server-a-beginners-tutorial-5fag",
+    description: "Step-by-step TypeScript tutorial to build a weather-data MCP server, connect it to VS Code and GitHub Copilot.",
+    tags: ["dev.to", "Tutorial", "TypeScript", "Beginner Friendly"]
+  },
+  {
+    title: "Build Your First MCP Server in Python in 10 Minutes",
+    type: "Blog",
+    tool: "MCP",
+    url: "https://dev.to/vertexaisearch/build-your-first-mcp-server-in-python-in-10-minutes-3e19",
+    description: "Concise guide using the FastMCP library. Covers JSON-RPC, stdio transport, and automatic tool registration.",
+    tags: ["dev.to", "Tutorial", "Python", "Quick Start"]
+  },
+  {
+    title: "Building Custom MCP Servers: Production-Grade AI Agent Tools",
+    type: "Blog",
+    tool: "MCP",
+    url: "https://dev.to/vertexaisearch/building-custom-mcp-servers-a-developers-guide-to-production-grade-ai-agent-tools-46e3",
+    description: "Advanced guide covering Streamable HTTP transport, OAuth 2.1 authentication, structured error handling, and MCP Inspector testing.",
+    tags: ["dev.to", "Advanced", "Production", "Security"]
+  },
+  {
+    title: "Getting Started with Google A2A: Multi-Agent UI Tutorial",
+    type: "Blog",
+    tool: "A2A",
+    url: "https://medium.com/@googlecloud/getting-started-with-a2a-protocol",
+    description: "Hands-on tutorial setting up a multi-agent UI with agents built in different frameworks (LangGraph, CrewAI, ADK) communicating via A2A.",
+    tags: ["Medium", "Tutorial", "Multi-Framework", "Hands-On"]
+  },
+  {
+    title: "A2A from Scratch: Build Two Agents and an Orchestrator",
+    type: "Blog",
+    tool: "A2A",
+    url: "https://medium.com/@a2a-protocol/a2a-from-scratch-build-agents-and-orchestrator",
+    description: "Practical guide for building two agents and an orchestrator from scratch using the official A2A Python SDK.",
+    tags: ["Medium", "Tutorial", "Python SDK", "From Scratch"]
+  },
+  {
+    title: "2025 Complete Guide: Agent2Agent (A2A) Protocol",
+    type: "Blog",
+    tool: "A2A",
+    url: "https://dev.to/google/complete-guide-agent2agent-a2a-protocol",
+    description: "Explains the A2A protocol architecture, Agent Cards, and how agents from different frameworks (AG2, CrewAI, Google ADK) communicate.",
+    tags: ["dev.to", "Complete Guide", "Protocol", "Interoperability"]
+  },
+  {
+    title: "Mastering LangGraph: Building Stateful, Production-Ready AI Agents in 2026",
+    type: "Blog",
+    tool: "LangGraph",
+    url: "https://medium.com/@langgraph/mastering-langgraph-stateful-production-agents-2026",
+    description: "Comprehensive 4,200+ word deep dive covering cyclic graphs, agentic RAG, multi-agent systems, HITL workflows, and deployment strategies.",
+    tags: ["Medium", "Deep Dive", "Production", "Advanced"]
+  },
+  {
+    title: "How to Build Better AI Agents with LangGraph",
+    type: "Blog",
+    tool: "LangGraph",
+    url: "https://medium.com/@langgraph/how-to-build-better-ai-agents-with-langgraph",
+    description: "Practical approach emphasizing LangGraph mental models — defining state early, conditional edges for decisions, and checkpointing as a safety net.",
+    tags: ["Medium", "Tutorial", "Best Practices", "State Management"]
+  },
+  {
+    title: "Build Your First AI Agent with LangGraph (2026)",
+    type: "Blog",
+    tool: "LangGraph",
+    url: "https://dev.to/langgraph/build-your-first-ai-agent-with-langgraph-2026",
+    description: "Step-by-step tutorial for building a research agent using the stable v1.0 API. Covers nodes, edges, state, and tool calling.",
+    tags: ["dev.to", "Tutorial", "Beginner Friendly", "v1.0 API"]
+  },
+  {
+    title: "Streaming AI Agent with FastAPI & LangGraph",
+    type: "Blog",
+    tool: "LangGraph",
+    url: "https://dev.to/langgraph/streaming-ai-agent-fastapi-langgraph",
+    description: "Production-ready guide for implementing SSE streaming, human-in-the-loop pauses, and session persistence with FastAPI.",
+    tags: ["dev.to", "Production", "FastAPI", "Streaming"]
+  },
+  {
+    title: "Building AI Agents with Google ADK — 2026 Edition",
+    type: "Blog",
+    tool: "Google ADK",
+    url: "https://medium.com/codex/building-ai-agents-google-adk-2026",
+    description: "Covers ADK v2 updates including unified context management, new deployment pipelines, and multi-language support (Python, TypeScript, Java, Go).",
+    tags: ["Medium", "Tutorial", "v2 Updates", "Multi-Language"]
+  },
+  {
+    title: "Building a Multi-Agent Orchestration System with AG2",
+    type: "Blog",
+    tool: "AG2",
+    url: "https://dev.to/ag2ai/building-multi-agent-orchestration-system-ag2",
+    description: "Simulate a dev team (PM, Architect, Developer) using AG2 and local LLMs via Ollama. Covers GroupChat patterns and tool delegation.",
+    tags: ["dev.to", "Tutorial", "Multi-Agent", "Local LLMs"]
+  },
+  {
+    title: "The 2026 AI Agent Framework Decision Guide",
+    type: "Blog",
+    tool: "General",
+    url: "https://dev.to/ai-frameworks/2026-agent-framework-decision-guide",
+    description: "High-level comparison to help choose between LangGraph, CrewAI, AG2, Google ADK, and OpenAI Agents SDK based on your production scenario.",
+    tags: ["dev.to", "Comparison", "Decision Guide", "Architecture"]
   }
 );

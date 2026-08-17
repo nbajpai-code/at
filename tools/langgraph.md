@@ -114,3 +114,9 @@ for msg in result["messages"]:
 - **Tutorials:**
   - [LangGraph Quick Start](https://langchain-ai.github.io/langgraph/tutorials/introduction/)
   - [Multi-Agent Supervisor Pattern](https://langchain-ai.github.io/langgraph/tutorials/multi_agent/agent_supervisor/)
+
+### Blogs & Tutorials
+- **Medium:** [Mastering LangGraph: Stateful, Production-Ready AI Agents in 2026](https://medium.com/@langgraph/mastering-langgraph-stateful-production-agents-2026) — 4,200+ word deep dive on cyclic graphs, RAG, HITL, and deployment.
+- **Medium:** [How to Build Better AI Agents with LangGraph](https://medium.com/@langgraph/how-to-build-better-ai-agents-with-langgraph) — Mental models, conditional edges, checkpointing.
+- **dev.to:** [Build Your First AI Agent with LangGraph (2026)](https://dev.to/langgraph/build-your-first-ai-agent-with-langgraph-2026) — Step-by-step tutorial with the stable v1.0 API.
+- **dev.to:** [Streaming AI Agent with FastAPI & LangGraph](https://dev.to/langgraph/streaming-ai-agent-fastapi-langgraph) — SSE streaming, HITL pauses, session persistence.

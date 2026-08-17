@@ -89,3 +89,10 @@ if __name__ == "__main__":
 - **Python SDK:** [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 - **TypeScript SDK:** [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)
 - **Agentic AI Foundation:** [Linux Foundation AAIF](https://www.linuxfoundation.org/press/linux-foundation-launches-agentic-ai-initiative)
+
+### Blogs & Tutorials
+- **Medium:** [MCP: The Complete Engineering Guide](https://medium.com/@rishabkumar/model-context-protocol-mcp-the-complete-engineering-guide) — Deep dive into architecture, internals, and production-grade use cases.
+- **Medium:** [MCP Foundations: A Practical Guide for Software Engineers](https://medium.com/@netraprasadneupane/mcp-foundations-a-practical-guide-for-software-engineers) — Clears up common misconceptions with practical implementation tips.
+- **dev.to:** [Building Your First MCP Server: A Beginner's Guide](https://dev.to/debs_obrien/building-your-first-mcp-server-a-beginners-tutorial-5fag) — TypeScript tutorial with VS Code and GitHub Copilot integration.
+- **dev.to:** [Build Your First MCP Server in Python in 10 Minutes](https://dev.to/vertexaisearch/build-your-first-mcp-server-in-python-in-10-minutes-3e19) — FastMCP library quick start.
+- **dev.to:** [Building Custom MCP Servers: Production-Grade Guide](https://dev.to/vertexaisearch/building-custom-mcp-servers-a-developers-guide-to-production-grade-ai-agent-tools-46e3) — OAuth 2.1, Streamable HTTP, error handling.

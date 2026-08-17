@@ -99,3 +99,6 @@ adk web
 - **Official Docs:** [Google ADK Documentation](https://google.github.io/adk-docs/)
 - **Vertex AI Agent Engine:** [Cloud Deployment Guide](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview)
 - **A2A Protocol:** [Agent2Agent Specification](https://github.com/google/A2A)
+
+### Blogs & Tutorials
+- **Medium:** [Building AI Agents with Google ADK — 2026 Edition](https://medium.com/codex/building-ai-agents-google-adk-2026) — Covers ADK v2 updates, unified context management, and multi-language support.

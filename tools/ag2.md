@@ -92,3 +92,6 @@ user_proxy.initiate_chat(
 - **Official Website:** [ag2.ai](https://ag2.ai/)
 - **Official Docs:** [AG2 Documentation](https://docs.ag2.ai/)
 - **Migration Guide:** [AutoGen to AG2 Migration](https://docs.ag2.ai/docs/migration-guide)
+
+### Blogs & Tutorials
+- **dev.to:** [Building a Multi-Agent Orchestration System with AG2](https://dev.to/ag2ai/building-multi-agent-orchestration-system-ag2) — Simulate a dev team (PM, Architect, Developer) using AG2 and local LLMs via Ollama.

@@ -134,3 +134,8 @@ print(response.json())
 - **Python SDK:** [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python)
 - **Go SDK:** [a2aproject/a2a-go](https://github.com/a2aproject/a2a-go)
 - **Google Blog Announcement:** [Announcing A2A Protocol](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
+
+### Blogs & Tutorials
+- **Medium:** [Getting Started with Google A2A](https://medium.com/@googlecloud/getting-started-with-a2a-protocol) — Multi-agent UI with LangGraph, CrewAI, and ADK communicating via A2A.
+- **Medium:** [A2A from Scratch](https://medium.com/@a2a-protocol/a2a-from-scratch-build-agents-and-orchestrator) — Build two agents and an orchestrator from scratch using the Python SDK.
+- **dev.to:** [Complete Guide: Agent2Agent Protocol](https://dev.to/google/complete-guide-agent2agent-a2a-protocol) — Architecture, Agent Cards, and cross-framework communication.
