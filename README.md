@@ -6,6 +6,29 @@ It covers integration-first platforms like **Zapier**, **Make.com**, and **n8n**
 
 ---
 
+## 🎯 Million Dollar AI Engineer Blueprint
+
+> **New**: A comprehensive career blueprint for becoming a top 1% AI engineer — the kind that commands \$500K–\$1M+ total compensation at frontier AI labs and elite tech companies.
+
+The blueprint covers everything from the 24-month learning roadmap with realistic OKRs, to technical foundations, core ML/AI skills, production systems, agentic AI mastery, portfolio building, and compensation strategy.
+
+| Guide | What It Covers |
+| :--- | :--- |
+| 👤 [The Million Dollar Profile](blueprint/01_the_million_dollar_profile.md) | 4 archetypes, comp breakdown by company, the $150K→$1M skill delta |
+| 🗓️ [Realistic 24-Month Roadmap](blueprint/02_realistic_roadmap.md) | Phase-by-phase plan with OKR templates, pace calibration, failure modes |
+| 🧱 [Foundations](blueprint/03_foundations.md) | Math, CS fundamentals, Python mastery, GPU literacy |
+| 🧠 [Core ML/AI Skills](blueprint/04_core_ml_ai_skills.md) | Classical ML → Deep Learning → Transformers → LLMs → 50 must-read papers |
+| 🏭 [Production AI Systems](blueprint/05_production_ai_systems.md) | MLOps, model serving, data engineering, cost engineering, system design |
+| 🤖 [Agentic AI Mastery](blueprint/06_agentic_ai_mastery.md) | Agents, LangGraph, MCP/A2A, multi-agent systems, evaluation |
+| 📣 [Portfolio & Brand](blueprint/07_portfolio_and_brand.md) | GitHub strategy, writing, OSS, conference speaking, network building |
+| 💰 [Compensation & Career](blueprint/08_compensation_and_career.md) | Level mapping, negotiation tactics, comp compounding, founder path |
+
+➡️ **[Start here → Blueprint Overview](blueprint/README.md)**
+
+---
+
+
+
 ## 🚀 Live Interactive Dashboard & Playground
 
 This repository doubles as a **premium web-based interactive dashboard** where you can:
