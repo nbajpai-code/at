@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenttools-kit"
+version = "1.0.0"
+description = "Agentic AI MCP Tool Manifest Validator and Workflow DAG Guardrail Toolkit"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+agenttools-cli = "agenttools.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agenttools*"]
